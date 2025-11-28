@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Navegacion.Finalizar">
+ <Grid Margin="-15">
+  <BoxView BackgroundColor="Black"
+           Opacity="0.7" />
+  <Grid VerticalOptions="End">
+   <BoxView CornerRadius="20,20,0,0"
+            BackgroundColor="White" />
+   <StackLayout HorizontalOptions="Center"
+                Padding="15">
+    <Label Text="¿Ha completado la solicitud?"
+           FontAttributes="Bold"
+           FontSize="30"
+           TextColor="Black"
+           HorizontalOptions="Center"
+           Margin="18"/>
+    <Grid ColumnDefinitions="auto,*"
+          RowDefinitions="*,auto,auto">
+     <StackLayout>
+      <Frame Padding="0"
+             WidthRequest="60"
+             HeightRequest="60"
+             CornerRadius="30"
+             HasShadow="False"
+             VerticalOptions="Center"
+             HorizontalOptions="Center">
+       <Image Source="{Binding Fotouser}"
+              Aspect="AspectFill" />
+      </Frame>
+      <Label Text="{Binding Nombreuser}"
+             HorizontalOptions="Center"
+             VerticalOptions="Center" />
+     </StackLayout>
+     <StackLayout Grid.Column="1"
+                  Orientation="Horizontal">
+      <StackLayout>
+       <Label Text="{Binding Origen}"
+              FontAttributes="Bold"
+              TextColor="Black"
+              FontSize="20" />
+       <Label Text="{Binding Destino}"
+              FontSize="17" />
+       <StackLayout Orientation="Horizontal">
+        <Label Text="{Binding Simbolomoneda}"
+               FontAttributes="Bold"
+               FontSize="Title"
+               TextColor="#ff3002" />
+        <Label Text="{Binding Tarifa}"
+               FontAttributes="Bold"
+               FontSize="Title"
+               TextColor="#ff3002" />
+        <Frame Padding="10,5"
+               CornerRadius="10"
+               HasShadow="False"
+               BackgroundColor="#CEFEF0">
+         <StackLayout Orientation="Horizontal">
+          <Image Source="{Binding Iconopasarela}"
+                 HeightRequest="15"
+                 Opacity="0.5" />
+          <Label Text="{Binding Pasarelapago}"
+                 VerticalOptions="Center"
+                 FontAttributes="Bold"
+                 TextColor="#00de87" />
+         </StackLayout>
+        </Frame>
+       </StackLayout>
+      </StackLayout>
+    
+     </StackLayout>
+   
+    </Grid>
+    <Button Text="Si"
+            FontSize="50"
+            FontAttributes="Bold"
+            CornerRadius="10"
+            BackgroundColor="#C9B3F7"
+            Command="{Binding Finalizarcommand}"
+            CommandParameter="Si"/>
+    <Button Text="No"
+            FontSize="50"
+            FontAttributes="Bold"
+            CornerRadius="10"
+            BackgroundColor="WhiteSmoke"
+            Command="{Binding Finalizarcommand}"
+            CommandParameter="No"/>
+   </StackLayout>
+  </Grid>
+  
+ </Grid>
+</ContentView>

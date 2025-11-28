@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.Tipotaxi"
+             xmlns:sombras="clr-namespace:Sharpnado.Shades;assembly=Sharpnado.Shadows"
+             BackgroundColor="#FBFAFF">
+ <StackLayout>
+  <StackLayout Orientation="Horizontal"
+               Margin="20,40,20,0">
+   <Label Text="Voy a trabajar con:"
+          FontAttributes="Bold"
+          FontSize="30"
+          VerticalOptions="Center"
+          TextColor="Black" />
+   
+  </StackLayout>
+  <sombras:Shadows CornerRadius="15"
+                   Shades="{sombras:SingleShade Offset='0,5' ,Opacity=0.4,Color=LightGray,BlurRadius=20}" >
+   <Frame CornerRadius="15"
+          HasShadow="False"
+          Margin="20">
+    <Frame.GestureRecognizers>
+     <TapGestureRecognizer Command="{Binding CerrarTipoCommand}" CommandParameter="auto"/>
+    </Frame.GestureRecognizers>
+    <StackLayout Orientation="Horizontal">
+     <Grid>
+      <Frame CornerRadius="60"
+             WidthRequest="60"
+             HeightRequest="60"
+             HorizontalOptions="Start"
+             VerticalOptions="Center"
+             TranslationX="-10"
+             Padding="10"
+             HasShadow="False">
+       <Frame.Background>
+        <LinearGradientBrush>
+         <GradientStop Color="#705AFE"
+                       Offset="0.5" />
+         <GradientStop Color="#4C35AA"
+                       Offset="1.0" />
+        </LinearGradientBrush>
+       </Frame.Background>
+       
+      </Frame>
+      <Image Source="https://i.ibb.co/5GysL5t/carro-deportivo.png"
+             HeightRequest="90" />
+      
+     </Grid>
+     <Label Text="auto"
+            VerticalOptions="Center"
+            FontAttributes="Bold"
+            FontSize="25"
+            Margin="18,0,0,0"
+            TextColor="Black" />
+     <Image Source="https://i.ibb.co/k6kFHWR/derecho.png"
+            HeightRequest="25"
+            HorizontalOptions="EndAndExpand" />
+    </StackLayout>
+   </Frame>
+  </sombras:Shadows>
+  <sombras:Shadows CornerRadius="15"
+                   Shades="{sombras:SingleShade Offset='0,5' ,Opacity=0.4,Color=LightGray,BlurRadius=20}">
+   <Frame HasShadow="False"
+          CornerRadius="15"
+          Margin="20">
+    <Frame.GestureRecognizers>
+     <TapGestureRecognizer Command="{Binding CerrarTipoCommand}"
+                           CommandParameter="moto-taxi" />
+    </Frame.GestureRecognizers>
+    <StackLayout Orientation="Horizontal">
+     <Grid>
+      <Frame CornerRadius="60"
+             WidthRequest="60"
+             HeightRequest="60"
+             HorizontalOptions="Start"
+             VerticalOptions="Center"
+             TranslationX="-10"
+             Padding="10"
+             HasShadow="False">
+       <Frame.Background>
+        <LinearGradientBrush>
+         <GradientStop Color="#F0DB4F"
+                       Offset="0.5" />
+         <GradientStop Color="#F23B00"
+                       Offset="1.0" />
+        </LinearGradientBrush>
+       </Frame.Background>
+      </Frame>
+      <Image Source="https://i.ibb.co/qmxs1Jr/mototaxi.png"
+             HeightRequest="90" />
+     </Grid>
+     <Label Text="moto-taxi"
+            VerticalOptions="Center"
+            FontAttributes="Bold"
+            FontSize="25"
+            Margin="18,0,0,0"
+            TextColor="Black" />
+     <Image Source="https://i.ibb.co/k6kFHWR/derecho.png"
+            HeightRequest="25"
+            HorizontalOptions="EndAndExpand" />
+    </StackLayout>
+   </Frame>
+  </sombras:Shadows>
+ </StackLayout>
+</ContentView>

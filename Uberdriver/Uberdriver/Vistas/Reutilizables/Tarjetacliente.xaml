@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Reutilizables.Tarjetacliente">
+ <Grid ColumnDefinitions="auto,*"
+       RowDefinitions="*,auto">
+  <StackLayout>
+   <Frame Padding="0"
+          WidthRequest="60"
+          HeightRequest="60"
+          CornerRadius="30"
+          HasShadow="False" VerticalOptions="Center"
+          HorizontalOptions="Center">
+    <Image Source="{Binding parametrosRecibe.Fotouser}"
+           Aspect="AspectFill" />
+   </Frame>
+   <Label Text="{Binding parametrosRecibe.NombrePasajero}"
+          HorizontalOptions="Center"
+          VerticalOptions="Center" />
+   <Label Text="{Binding parametrosRecibe.tiempo}"
+          HorizontalOptions="Center"
+          TextColor="#a9a9a8" />
+  </StackLayout>
+  <StackLayout Grid.Column="1">
+   <Label Text="{Binding parametrosRecibe.origen_lugar}"
+          FontAttributes="Bold"
+          TextColor="Black"
+          FontSize="20" />
+   <Label Text="{Binding parametrosRecibe.destino_lugar}"
+          FontSize="17" />
+   <StackLayout Orientation="Horizontal">
+    <StackLayout Orientation="Horizontal">
+     <Label Text="{Binding parametrosRecibe.Simbolomoneda}"
+            FontAttributes="Bold"
+            FontSize="12"
+            TextColor="#ff3002"
+            VerticalOptions="Center" />
+     <Label Text="{Binding parametrosRecibe.tarifa}"
+            FontAttributes="Bold"
+            FontSize="17"
+            TextColor="#ff3002"
+            VerticalOptions="Center" />
+    </StackLayout>
+    <StackLayout Orientation="Horizontal">
+     <Label Text="{Binding parametrosRecibe.distancia}"
+            VerticalOptions="Center"
+            FontAttributes="Bold" />
+     <Label Text="metro"
+            VerticalOptions="Center"
+            FontAttributes="Bold" />
+    </StackLayout>
+    <Frame Padding="10,5"
+           CornerRadius="10"
+           HasShadow="False"
+           BackgroundColor="#CEFEF0">
+     <StackLayout Orientation="Horizontal">
+      <Image Source="{Binding parametrosRecibe.IconopasarelaPago}"
+             HeightRequest="15"
+             Opacity="0.5" />
+      <Label Text="{Binding parametrosRecibe.PasarelaPago}"
+             VerticalOptions="Center"
+             FontAttributes="Bold"
+             TextColor="#00de87" />
+     </StackLayout>
+    </Frame>
+   </StackLayout>
+  </StackLayout>
+  <BoxView Grid.Row="1"
+           Grid.ColumnSpan="2"
+           CornerRadius="10"
+           HeightRequest="2"
+           Opacity="0.5"
+           BackgroundColor="#E0E4E2"
+           Margin="0,0,0,10" />
+ </Grid>
+</ContentView>

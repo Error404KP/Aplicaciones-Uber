@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.VerificacionPage"
+             xmlns:vistas="clr-namespace:Uberdriver.Vistas.Verificacion"
+             NavigationPage.HasNavigationBar="False">
+ <Grid>
+  <StackLayout Margin="10,30,10,0">
+   <StackLayout Orientation="Horizontal">
+    <Label Text="Verificación"
+           FontAttributes="Bold"
+           FontSize="30"
+           VerticalOptions="Center"
+           TextColor="Black"
+           HorizontalOptions="CenterAndExpand" />
+   </StackLayout>
+   <Frame CornerRadius="15"
+          HasShadow="False">
+    <StackLayout Spacing="30">
+     <StackLayout Orientation="Horizontal">
+      <StackLayout.GestureRecognizers>
+       <TapGestureRecognizer Command="{Binding IracercademiCommand}" />
+      </StackLayout.GestureRecognizers>
+      <Label Text="Acerca de mí"
+             FontAttributes="Bold"
+             TextColor="Black"
+             FontSize="20" />
+      <Image Source="https://i.ibb.co/q5twjfw/mover-al-siguiente.png"
+             HeightRequest="20"
+             HorizontalOptions="EndAndExpand" />
+     </StackLayout>
+     <BoxView BackgroundColor="LightGray"
+              HeightRequest="0.8" />
+     <StackLayout Orientation="Horizontal">
+      <StackLayout.GestureRecognizers>
+       <TapGestureRecognizer Command="{Binding InfovehiculoCommand}" />
+      </StackLayout.GestureRecognizers>
+      <Label Text="Información acerca del vehículo"
+             FontAttributes="Bold"
+             TextColor="Black"
+             FontSize="20" />
+      <Image Source="https://i.ibb.co/q5twjfw/mover-al-siguiente.png"
+             HeightRequest="20"
+             HorizontalOptions="EndAndExpand" />
+     </StackLayout>
+    </StackLayout>
+   </Frame>
+   <Button Text="Finalizar"
+           FontAttributes="Bold"
+           TextTransform="None"
+           CornerRadius="15"
+           BackgroundColor="#705AFE"
+           TextColor="White"
+           FontSize="30"
+           VerticalOptions="EndAndExpand"
+           Margin="20"
+           Command="{Binding InsertarConductorCommand}">
+    <Button.Triggers>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Apellido}"
+                  Value="">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Nombre}"
+                  Value="">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Fotoperfil}"
+                  Value="https://i.ibb.co/LgPcDX0/usuario.png">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Txtnroplaca}"
+                  Value="">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Imgfotovehi}"
+                  Value="https://i.ibb.co/WvzzYzK/resource5a6afe338157a-peugeotkarealdecom-nuevo-peugeot-308-gt-de-225-cv-y-cambio-de-8-velocidades.jpg">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+    </Button.Triggers>
+   </Button>
+  </StackLayout>
+
+  <vistas:Tipotaxi IsVisible="{Binding VisibleTipo}" />
+  <vistas:Acercademi IsVisible="{Binding Acercademi}"/>
+  <vistas:InfoVehiculo IsVisible="{Binding Infovehiculo}"/>
+  <vistas:VerificacionPendiente IsVisible="{Binding IsvisiblePendiente}"/>
+ </Grid>
+ 
+</ContentPage>

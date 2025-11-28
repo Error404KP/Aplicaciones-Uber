@@ -1,0 +1,97 @@
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.deps.json
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.dll
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.pdb
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.csproj.AssemblyReference.cache
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.GeneratedMSBuildEditorConfig.editorconfig
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\App.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Negociar.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Pedidos.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.AssemblyInfoInputs.cache
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.AssemblyInfo.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.csproj.CoreCompileInputs.cache
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\XamlC.stamp
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.dll
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\refint\Uberdriver.dll
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.pdb
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\ref\Uberdriver.dll
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\Tarjetacliente.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Ofreciendotarifa.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Tiempodellegada.xaml.g.cs
+E:\Proyectos Xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Navegar.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.deps.json
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.dll
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.pdb
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.csproj.AssemblyReference.cache
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Configuraciones\Perfiluser.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Finalizar.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Navegar.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Negociar.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Ofreciendotarifa.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Pedidos.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\SinRutas.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Tiempodellegada.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\CompletarReg.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\Crearcuenta.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\Digitarcodigo.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\Empezar.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\ConfigView.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\Listapaises.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\Tarjetacliente.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Acercademi.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\InfoVehiculo.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Tipotaxi.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Vehiculo\FotoVehiculo.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Vehiculo\Marca.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Vehiculo\NumeroPlaca.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\VerificacionPage.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\VerificacionPendiente.xaml.g.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.AssemblyInfoInputs.cache
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.AssemblyInfo.cs
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.csproj.CoreCompileInputs.cache
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.dll
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\refint\Uberdriver.dll
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.pdb
+D:\Proyectos xamarin\Desafios\Hijos\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\ref\Uberdriver.dll
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.deps.json
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.dll
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\bin\Debug\netstandard2.0\Uberdriver.pdb
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.csproj.AssemblyReference.cache
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Configuraciones\Perfiluser.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Finalizar.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Navegar.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Negociar.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Ofreciendotarifa.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Pedidos.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\SinRutas.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Navegacion\Tiempodellegada.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\CompletarReg.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\Crearcuenta.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\Digitarcodigo.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Registro\Empezar.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\ConfigView.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\Listapaises.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Reutilizables\Tarjetacliente.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Acercademi.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\InfoVehiculo.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Tipotaxi.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Vehiculo\FotoVehiculo.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Vehiculo\Marca.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\Vehiculo\NumeroPlaca.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\VerificacionPage.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Vistas\Verificacion\VerificacionPendiente.xaml.g.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.AssemblyInfoInputs.cache
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.AssemblyInfo.cs
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.csproj.CoreCompileInputs.cache
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.dll
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\refint\Uberdriver.dll
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\Uberdriver.pdb
+C:\Users\kp_error_404\Desktop\4TO CUATRIMESTRE\APLIACIONES MOVILES\Uber Proecto Juan\Uberdriver\Uberdriver\obj\Debug\netstandard2.0\ref\Uberdriver.dll

@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Navegacion.Ofreciendotarifa"
+             xmlns:vistas="clr-namespace:Uberdriver.Vistas.Reutilizables">
+    <Grid>
+        <BoxView BackgroundColor="#5D1CE7"
+                 Opacity="0.5" />
+        <StackLayout VerticalOptions="Center">
+   <Label Text="{Binding Progress,Mode=TwoWay}"
+          HorizontalOptions="Center"
+          FontAttributes="Bold"
+          FontSize="60"
+          TextColor="White" />
+   <Label Text="Ofreciendo su tarifa PEN 25,  espere la respuesta"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center"
+                   FontSize="23"
+                   WidthRequest="300"
+                   HorizontalTextAlignment="Center"/>
+            <Grid Margin="0,18">
+                <Frame HeightRequest="60"
+                       WidthRequest="60"
+                       HorizontalOptions="Center"
+                       CornerRadius="30"
+                       Padding="0">
+                     <Image Source="https://i.ibb.co/G55wSCV/Karol-G-sencillo-Provenza-02.jpg"
+                       Aspect="AspectFill"/>
+                </Frame>
+                <Frame HeightRequest="60"
+                       WidthRequest="60"
+                       HorizontalOptions="Center"
+                       CornerRadius="30"
+                       Padding="0"
+                       TranslationX="30">
+                    <Image Source="https://i.ibb.co/w0PJPKx/dread-mar-i.jpg"
+                           Aspect="AspectFill" />
+                </Frame>
+            </Grid>
+            <Label Text="5 conductores más han ofrecido sus precios"
+                   HorizontalOptions="Center"
+                   TextColor="White"
+                   FontSize="23"
+                   FontAttributes="Bold"
+                  WidthRequest="250"
+                   HorizontalTextAlignment="Center"/>
+        </StackLayout>
+        <Frame  VerticalOptions="End"
+                Margin="15"
+                CornerRadius="15"
+                HasShadow="False">
+   <vistas:Tarjetacliente />
+  </Frame>
+    </Grid>
+</ContentView>

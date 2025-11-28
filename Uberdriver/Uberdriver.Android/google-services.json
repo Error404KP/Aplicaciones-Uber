@@ -1,0 +1,47 @@
+{
+    "project_info": {
+        "project_number": "400207830440",
+        "project_id": "uberapp-curso-6268a",
+        "storage_bucket": "uberapp-curso-6268a.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:400207830440:android:29010bdcaadb30413d519d",
+                "android_client_info": {
+                    "package_name": "com.codigo369.uberapp"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "400207830440-02hpnrmv1o77k7deekdnb473du18cqc0.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.codigo369.uberapp",
+                        "certificate_hash": "3a3b39c07a933685f1c1a56c700d947ac5bbeecc"
+                    }
+                },
+                {
+                    "client_id": "400207830440-t3sljddssdd9367ckptr9gsbc64rr6i0.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyCaDC49yXsswbY6-FCIu4ByYuLfxoBlX4k"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "400207830440-t3sljddssdd9367ckptr9gsbc64rr6i0.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}

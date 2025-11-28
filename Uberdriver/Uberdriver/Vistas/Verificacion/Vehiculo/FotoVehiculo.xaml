@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.Vehiculo.FotoVehiculo">
+ <ScrollView>
+  <StackLayout BackgroundColor="#EDEDED">
+   <StackLayout Orientation="Horizontal"
+                Margin="20,20,20,0">
+    <Label Text="Atras"
+           HorizontalOptions="Start"
+           BackgroundColor="Transparent"
+           TextTransform="None"
+           FontAttributes="Bold"
+           FontSize="18"
+           TextColor="#7250FF"
+           VerticalOptions="Center">
+     <Label.GestureRecognizers>
+      <TapGestureRecognizer Command="{Binding VolverfotovehiCommand}" />
+     </Label.GestureRecognizers>
+    </Label>
+    <Label Text="Foto"
+           FontAttributes="Bold"
+           FontSize="20"
+           VerticalOptions="Center"
+           TextColor="Black"
+           HorizontalOptions="CenterAndExpand" />
+    <Label Text="Cerrar"
+           BackgroundColor="Transparent"
+           TextTransform="None"
+           FontAttributes="Bold"
+           FontSize="18"
+           VerticalOptions="Center">
+     <Label.GestureRecognizers>
+      <TapGestureRecognizer Command="{Binding VolverfotovehiCommand}" />
+     </Label.GestureRecognizers>
+    </Label>
+   </StackLayout>
+   <Frame Margin="20"
+          CornerRadius="20"
+          HasShadow="False">
+    <StackLayout Spacing="15">
+     <Frame Padding="0"
+            CornerRadius="15"
+            HasShadow="False">
+      <Image Source="{Binding Imgfotovehi}"
+             Aspect="AspectFill" />
+     </Frame>
+     <Label Text="Tome una foto de su vehiculo que se muestre la placa."
+            TextColor="Black"
+            FontSize="18"
+            HorizontalOptions="Center" />
+     <Button Text="Añadir"
+             CornerRadius="15"
+             HorizontalOptions="Center"
+             BackgroundColor="#BFB5FE"
+             FontAttributes="Bold"
+             TextTransform="None"
+             FontSize="18"
+             Command="{Binding SelectFotoVehiCommand}" />
+    </StackLayout>
+   </Frame>
+   <Button Text="Siguiente"
+           TextTransform="None"
+           FontAttributes="Bold"
+           Margin="20"
+           VerticalOptions="EndAndExpand"
+           FontSize="30"
+           CornerRadius="10"
+           BackgroundColor="#705AFE"
+           TextColor="White"
+           Command="{Binding VolverfotovehiCommand}">
+    <Button.Triggers>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Imgfotovehi}"
+                  Value="https://i.ibb.co/WvzzYzK/resource5a6afe338157a-peugeotkarealdecom-nuevo-peugeot-308-gt-de-225-cv-y-cambio-de-8-velocidades.jpg">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+    </Button.Triggers>
+   </Button>
+  </StackLayout>
+ </ScrollView>
+</ContentView>

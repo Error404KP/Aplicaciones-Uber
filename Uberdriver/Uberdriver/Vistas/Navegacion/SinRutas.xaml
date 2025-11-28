@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Navegacion.SinRutas"
+             xmlns:forms="clr-namespace:Lottie.Forms;assembly=Lottie.Forms">
+ <Grid Margin="-20,-40">
+  <BoxView BackgroundColor="Black"
+           Opacity="0.9" />
+  <StackLayout VerticalOptions="Center">
+   <Label Text="Sin rutas"
+          FontAttributes="Bold"
+          FontSize="50"
+          HorizontalOptions="Center"
+          VerticalOptions="Center"
+          TextColor="White" />
+   <Label Text="intenta activar tu ubicación..."
+          FontAttributes="Bold"
+          FontSize="20"
+          HorizontalOptions="Center"
+          VerticalOptions="Center"
+          TextColor="White" />
+   <forms:AnimationView Animation="sinrutas.json"
+                        RepeatMode="Infinite"
+                        WidthRequest="300"
+                        HeightRequest="300" />
+   <Button Text="volver"
+           TextTransform="None"
+           HorizontalOptions="Center"
+           HeightRequest="70"
+           FontAttributes="Bold"
+           FontSize="Title"
+           WidthRequest="180"
+           CornerRadius="15"
+           Command="{Binding Volvercommand}" />
+  </StackLayout>
+ </Grid>
+</ContentView>

@@ -1,0 +1,268 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistamodelo\\vmcompletarreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistamodelo\\vmcompletarreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8768271-E158-4C8B-9EA1-ED05641B5706}|Uberdriver.Android\\Uberdriver.Android.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver.android\\googlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8768271-E158-4C8B-9EA1-ED05641B5706}|Uberdriver.Android\\Uberdriver.Android.csproj|solutionrelative:uberdriver.android\\googlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8768271-E158-4C8B-9EA1-ED05641B5706}|Uberdriver.Android\\Uberdriver.Android.csproj|C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\uberdriver.android\\google-services.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8768271-E158-4C8B-9EA1-ED05641B5706}|Uberdriver.Android\\Uberdriver.Android.csproj|solutionrelative:uberdriver.android\\google-services.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\conexiones\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\conexiones\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistamodelo\\vmcrearcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistamodelo\\vmcrearcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\datos\\dofertas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\datos\\dofertas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\servicios\\googlemapsapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\servicios\\googlemapsapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistamodelo\\vmpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistamodelo\\vmpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistas\\navegacion\\finalizar.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistas\\navegacion\\finalizar.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistas\\navegacion\\navegar.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistas\\navegacion\\navegar.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistas\\navegacion\\pedidos.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistas\\navegacion\\pedidos.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\datos\\dpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\datos\\dpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistamodelo\\vmnegociar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistamodelo\\vmnegociar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistas\\navegacion\\negociar.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistas\\navegacion\\negociar.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|c:\\users\\kp_error_404\\desktop\\4to cuatrimestre\\apliaciones moviles\\uber proecto juan\\uberdriver\\uberdriver\\vistas\\navegacion\\pedidos.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA0AFB54-3F35-4122-93FA-67AFA2AECBEC}|Uberdriver\\Uberdriver.csproj|solutionrelative:uberdriver\\vistas\\navegacion\\pedidos.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GoogleManager.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver.Android\\GoogleManager.cs",
+              "RelativeDocumentMoniker": "Uberdriver.Android\\GoogleManager.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver.Android\\GoogleManager.cs",
+              "RelativeToolTip": "Uberdriver.Android\\GoogleManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:02:25.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VMcompletarreg.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMcompletarreg.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\VistaModelo\\VMcompletarreg.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMcompletarreg.cs",
+              "RelativeToolTip": "Uberdriver\\VistaModelo\\VMcompletarreg.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwFcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:45:00.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VMcrearcuenta.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMcrearcuenta.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\VistaModelo\\VMcrearcuenta.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMcrearcuenta.cs",
+              "RelativeToolTip": "Uberdriver\\VistaModelo\\VMcrearcuenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:44:34.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "google-services.json",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver.Android\\google-services.json",
+              "RelativeDocumentMoniker": "Uberdriver.Android\\google-services.json",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver.Android\\google-services.json",
+              "RelativeToolTip": "Uberdriver.Android\\google-services.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T23:43:06.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Constantes.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Conexiones\\Constantes.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\Conexiones\\Constantes.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Conexiones\\Constantes.cs",
+              "RelativeToolTip": "Uberdriver\\Conexiones\\Constantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dofertas.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Datos\\Dofertas.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\Datos\\Dofertas.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Datos\\Dofertas.cs",
+              "RelativeToolTip": "Uberdriver\\Datos\\Dofertas.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAABUAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GoogleMapsApiService.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Servicios\\GoogleMapsApiService.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\Servicios\\GoogleMapsApiService.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Servicios\\GoogleMapsApiService.cs",
+              "RelativeToolTip": "Uberdriver\\Servicios\\GoogleMapsApiService.cs",
+              "ViewState": "AQIAAMwAAAAAAAAAAAAAAOUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Finalizar.xaml",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Finalizar.xaml",
+              "RelativeDocumentMoniker": "Uberdriver\\Vistas\\Navegacion\\Finalizar.xaml",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Finalizar.xaml",
+              "RelativeToolTip": "Uberdriver\\Vistas\\Navegacion\\Finalizar.xaml",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAABsAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T23:36:52.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dpedidos.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Datos\\Dpedidos.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\Datos\\Dpedidos.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Datos\\Dpedidos.cs",
+              "RelativeToolTip": "Uberdriver\\Datos\\Dpedidos.cs",
+              "ViewState": "AQIAAHIAAAAAAAAAAAAowFsAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pedidos.xaml",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml",
+              "RelativeDocumentMoniker": "Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml",
+              "RelativeToolTip": "Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml",
+              "ViewState": "AQIAAHUAAAAAAAAAAAAAAH8AAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T23:36:52.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Pedidos.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml.cs",
+              "RelativeToolTip": "Uberdriver\\Vistas\\Navegacion\\Pedidos.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VMpedidos.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMpedidos.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\VistaModelo\\VMpedidos.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMpedidos.cs",
+              "RelativeToolTip": "Uberdriver\\VistaModelo\\VMpedidos.cs",
+              "ViewState": "AQIAAKABAAAAAAAAAAAWwKcBAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VMnegociar.cs",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMnegociar.cs",
+              "RelativeDocumentMoniker": "Uberdriver\\VistaModelo\\VMnegociar.cs",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\VistaModelo\\VMnegociar.cs",
+              "RelativeToolTip": "Uberdriver\\VistaModelo\\VMnegociar.cs",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAAABwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:36:52.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Negociar.xaml",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Negociar.xaml",
+              "RelativeDocumentMoniker": "Uberdriver\\Vistas\\Navegacion\\Negociar.xaml",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Negociar.xaml",
+              "RelativeToolTip": "Uberdriver\\Vistas\\Navegacion\\Negociar.xaml",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABIAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T23:36:52.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Navegar.xaml",
+              "DocumentMoniker": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Navegar.xaml",
+              "RelativeDocumentMoniker": "Uberdriver\\Vistas\\Navegacion\\Navegar.xaml",
+              "ToolTip": "C:\\Users\\kp_error_404\\Desktop\\4TO CUATRIMESTRE\\APLIACIONES MOVILES\\Uber Proecto Juan\\Uberdriver\\Uberdriver\\Vistas\\Navegacion\\Navegar.xaml",
+              "RelativeToolTip": "Uberdriver\\Vistas\\Navegacion\\Navegar.xaml",
+              "ViewState": "AQIAACwAAAAAAAAAAAAAAD0AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T23:36:52.711Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.Vehiculo.Marca" Visual="Material">
+ <ScrollView>
+  <StackLayout BackgroundColor="#EDEDED">
+   <StackLayout Orientation="Horizontal"
+                Margin="20,20,20,0">
+    <Label Text="Atras"
+           HorizontalOptions="Start"
+           BackgroundColor="Transparent"
+           TextTransform="None"
+           FontAttributes="Bold"
+           FontSize="18"
+           TextColor="#7250FF"
+           VerticalOptions="Center">
+     <Label.GestureRecognizers>
+      <TapGestureRecognizer Command="{Binding VolvermarcaCommand}" />
+     </Label.GestureRecognizers>
+    </Label>
+    <Label Text="Marca"
+           FontAttributes="Bold"
+           FontSize="30"
+           VerticalOptions="Center"
+           TextColor="Black"
+           HorizontalOptions="CenterAndExpand">
+     <Label.GestureRecognizers>
+      <TapGestureRecognizer Command="{Binding VolvermarcaCommand}" />
+     </Label.GestureRecognizers>
+    </Label>
+    <Label Text="Cerrar"
+           BackgroundColor="Transparent"
+           TextTransform="None"
+           FontAttributes="Bold"
+           FontSize="18"
+           VerticalOptions="Center" />
+   </StackLayout>
+   <Frame HasShadow="False"
+          Margin="20"
+          CornerRadius="20">
+    <Entry Placeholder="Ingrese marca y modelo"
+           BackgroundColor="White"
+           FontAttributes="Bold"
+           FontSize="20"
+           x:Name="txtmarca"
+           Text="{Binding Txtmarca}" />
+   </Frame>
+   <Button Text="Siguiente"
+           TextTransform="None"
+           FontAttributes="Bold"
+           Margin="20"
+           VerticalOptions="EndAndExpand"
+           FontSize="30"
+           CornerRadius="10"
+           BackgroundColor="#705AFE"
+           TextColor="White"
+           Command="{Binding VolvermarcaCommand}">
+    <Button.Triggers>
+     <DataTrigger TargetType="Button"
+                  Binding="{Binding Source={x:Reference txtmarca},Path=Text.Length}"
+                  Value="0">
+      <Setter Property="IsEnabled"
+              Value="False" />
+     </DataTrigger>
+    </Button.Triggers>
+   </Button>
+  </StackLayout>
+ </ScrollView>
+</ContentView>

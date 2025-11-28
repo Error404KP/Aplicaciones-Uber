@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Navegacion.Tiempodellegada"
+             xmlns:vistas="clr-namespace:Uberdriver.Vistas.Reutilizables">
+    <Grid Padding="-20,-40">
+        <BoxView BackgroundColor="#5D1CE7"
+                 Opacity="0.5" />
+        <Frame Margin="15"
+               CornerRadius="20"
+               VerticalOptions="EndAndExpand"
+               HasShadow="False">
+            <StackLayout>
+    <vistas:Tarjetacliente />
+    <StackLayout>
+                    <Label Text="¿Cuál es su hora prevista de llegada?"
+                           FontAttributes="Bold"
+                           FontSize="Title"
+                           HorizontalTextAlignment="Center"
+                           TextColor="Black" />
+                    <Label Text="Seleccione el tiempo más preciso"
+                           FontSize="Subtitle"
+                           HorizontalTextAlignment="Center" />
+                    <CollectionView HeightRequest="300"
+                                    ItemsSource="{Binding Listatiempo}"
+                                    x:Name="listatiempo">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Padding="10">
+                                    <Button Text="{Binding tiempoproximo}"
+                                            FontSize="20"
+                                            BackgroundColor="#5D1CE7"
+                                            TextColor="White"
+                                            FontAttributes="Bold"
+                                            CornerRadius="10"
+                                            TextTransform="None"
+                                            Command="{Binding Path=BindingContext.InsertarOfertacommand,Source={x:Reference listatiempo}}"
+                                            CommandParameter="{Binding .}" />
+                                </Grid>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                    <Button Text="Cancelar"
+                            TextTransform="None"
+                            CornerRadius="10"
+                            BackgroundColor="#C9B3F7"
+                            FontAttributes="Bold"
+             FontSize="20"
+             Command="{Binding CerrartiemposLlegadacommand}"/>
+                </StackLayout>
+            </StackLayout>
+        </Frame>
+    </Grid>
+</ContentView>

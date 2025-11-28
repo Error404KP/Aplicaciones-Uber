@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Navegacion.Navegar"
+             xmlns:map="clr-namespace:Xamarin.Forms.GoogleMaps;assembly=Xamarin.Forms.GoogleMaps"
+             xmlns:vistas="clr-namespace:Uberdriver.Vistas.Navegacion"
+             xmlns:reutil="clr-namespace:Uberdriver.Vistas.Reutilizables">
+ <Grid BackgroundColor="White"
+       RowDefinitions="auto,*,auto,auto"
+       Margin="15,40">
+  <StackLayout>
+   <Button Text="Cancelar"
+           HorizontalOptions="Start"
+           CornerRadius="10"
+           BackgroundColor="#C9B3F7"
+           TextTransform="None"
+           FontAttributes="Bold"
+           FontSize="18" />
+  </StackLayout>
+  <Frame Grid.Row="1"
+         CornerRadius="15"
+         Padding="0"
+         Margin="0,15"
+         HasShadow="False">
+   <Grid>
+    <map:Map x:Name="Mapa"/>
+   
+   </Grid>
+  </Frame>
+  <Frame Grid.Row="2"
+         CornerRadius="30"
+         HasShadow="False"
+         HorizontalOptions="Start"
+         BackgroundColor="#5D1CE7"
+         Padding="15,13">
+   <StackLayout Orientation="Horizontal">
+    <Image Source="https://i.ibb.co/X5ZBWgF/direccion.png"
+           HeightRequest="25" />
+    <Label Text="Navegar"
+           TextColor="White"
+           FontAttributes="Bold"
+           VerticalOptions="Center"
+           FontSize="18" />
+    <StackLayout.GestureRecognizers>
+     <TapGestureRecognizer Command="{Binding NavegaralpuntoAcommand}" />
+    </StackLayout.GestureRecognizers>
+   </StackLayout>
+  </Frame>
+  <Frame Grid.Row="3"
+         CornerRadius="10"
+         HasShadow="False">
+ 
+   <Grid ColumnDefinitions="auto,*"
+         RowDefinitions="*,auto,auto">
+    <StackLayout>
+     <Frame Padding="0"
+            WidthRequest="60"
+            HeightRequest="60"
+            CornerRadius="30"
+            HasShadow="False"
+            VerticalOptions="Center"
+            HorizontalOptions="Center">
+      <Image Source="{Binding Fotouser}"
+             Aspect="AspectFill" />
+     </Frame>
+     <Label Text="{Binding Nombreuser}"
+            HorizontalOptions="Center"
+            VerticalOptions="Center" />
+  
+    </StackLayout>
+    <StackLayout Grid.Column="1"
+                 Orientation="Horizontal">
+     <StackLayout>
+      <Label Text="{Binding Origen}"
+             FontAttributes="Bold"
+             TextColor="Black"
+             FontSize="20" />
+      <Label Text="{Binding Destino}"
+             FontSize="17" />
+      <StackLayout Orientation="Horizontal">
+       <Label Text="{Binding Simbolomoneda}"
+              FontAttributes="Bold"
+              FontSize="Title"
+              TextColor="#ff3002" />
+       <Label Text="{Binding Tarifa}"
+              FontAttributes="Bold"
+              FontSize="Title"
+              TextColor="#ff3002" />
+       <Frame Padding="10,5"
+              CornerRadius="10"
+              HasShadow="False"
+              BackgroundColor="#CEFEF0">
+        <StackLayout Orientation="Horizontal">
+         <Image Source="{Binding Iconopasarela}"
+                HeightRequest="15"
+                Opacity="0.5" />
+         <Label Text="{Binding Pasarelapago}"
+                VerticalOptions="Center"
+                FontAttributes="Bold"
+                TextColor="#00de87" />
+        </StackLayout>
+       </Frame>
+      </StackLayout>
+     </StackLayout>
+     <Image Source="https://i.ibb.co/KwgtYNJ/llamada-2.png"
+            HeightRequest="50"
+            HorizontalOptions="EndAndExpand">
+      <Image.GestureRecognizers>
+       <TapGestureRecognizer Command="{Binding Llamarcommand}"/>
+      </Image.GestureRecognizers>
+     </Image>
+    </StackLayout>
+    <StackLayout Grid.Row="2"
+                 Grid.ColumnSpan="2">
+     <Button Text="He llegado"
+             BackgroundColor="#B9B0D9"
+             CornerRadius="10"
+             FontAttributes="Bold"
+             TextTransform="None"
+             FontSize="25"
+             IsVisible="{Binding VisibleBtnHellegado}"
+             Command="{Binding Hellegadocommand}"/>
+     <Button Text="Finalizar viaje"
+             BackgroundColor="#DBCCF9"
+             CornerRadius="10"
+             FontAttributes="Bold"
+             TextTransform="None"
+             FontSize="25"
+             IsVisible="{Binding VisibleBtnFin}"
+             Command="{Binding Verfinalizarcommand}"/>
+    </StackLayout>
+   </Grid>
+  </Frame>
+  <vistas:Finalizar Grid.RowSpan="4"
+                    IsVisible="{Binding VisibleFinalizar}" />
+ </Grid>
+</ContentView>

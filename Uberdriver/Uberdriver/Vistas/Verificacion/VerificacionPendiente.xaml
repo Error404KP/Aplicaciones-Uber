@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.VerificacionPendiente">
+ <StackLayout BackgroundColor="White">
+  <StackLayout.Background>
+   <LinearGradientBrush>
+    <GradientStop Color="#673AB7"
+                  Offset="0.5" />
+    <GradientStop Color="#512DA8"
+                  Offset="1.0" />
+   </LinearGradientBrush>
+  </StackLayout.Background>
+  <Label Text="Verificación pendiente de aprobación"
+         VerticalOptions="CenterAndExpand"
+         HorizontalOptions="CenterAndExpand"
+         FontSize="30"
+         FontAttributes="Bold"
+         HorizontalTextAlignment="Center"
+         TextColor="White" />
+ </StackLayout>
+</ContentView>

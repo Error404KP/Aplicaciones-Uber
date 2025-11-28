@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.InfoVehiculo"
+             xmlns:vistas="clr-namespace:Uberdriver.Vistas.Verificacion.Vehiculo">
+ <Grid BackgroundColor="White">
+  <StackLayout Margin="10,30,10,0">
+   <StackLayout Orientation="Horizontal">
+    <Button Text="Atras"
+            BackgroundColor="Transparent"
+            CornerRadius="15"
+            TextTransform="None"
+            FontAttributes="Bold"
+            FontSize="18"
+            TextColor="#7250FF"
+            Command="{Binding VolverinfovehCommand}" />
+    <Label Text="Tu vehículo"
+           FontAttributes="Bold"
+           FontSize="30"
+           VerticalOptions="Center"
+           TextColor="Black"
+           HorizontalOptions="CenterAndExpand" />
+    <Button Text="Cerrar"
+            BackgroundColor="Transparent"
+            CornerRadius="15"
+            TextTransform="None"
+            FontAttributes="Bold"
+            FontSize="18"
+            Command="{Binding VolverinfovehCommand}" />
+   </StackLayout>
+   <Frame CornerRadius="15"
+          HasShadow="False">
+    <StackLayout Spacing="30">
+     <StackLayout Orientation="Horizontal">
+      <StackLayout.GestureRecognizers>
+       <TapGestureRecognizer Command="{Binding IrmarcaCommand}" />
+      </StackLayout.GestureRecognizers>
+      <Label Text="Marca"
+             FontAttributes="Bold"
+             TextColor="Black"
+             FontSize="20"></Label>
+      <Image Source="https://i.ibb.co/q5twjfw/mover-al-siguiente.png"
+             HeightRequest="20"
+             HorizontalOptions="EndAndExpand" />
+     </StackLayout>
+     <BoxView BackgroundColor="LightGray"
+              HeightRequest="0.8" />
+     <StackLayout Orientation="Horizontal">
+      <StackLayout.GestureRecognizers>
+       <TapGestureRecognizer Command="{Binding IrnroplacaCommand}" />
+      </StackLayout.GestureRecognizers>
+      <Label Text="Numero de placa"
+             FontAttributes="Bold"
+             TextColor="Black"
+             FontSize="20" />
+      <Image Source="https://i.ibb.co/q5twjfw/mover-al-siguiente.png"
+             HeightRequest="20"
+             HorizontalOptions="EndAndExpand" />
+     </StackLayout>
+     <BoxView BackgroundColor="LightGray"
+              HeightRequest="0.8" />
+     <StackLayout Orientation="Horizontal">
+      <StackLayout.GestureRecognizers>
+       <TapGestureRecognizer Command="{Binding IrfotovehiCommand}" />
+      </StackLayout.GestureRecognizers>
+      <Label Text="Foto del vehículo"
+             FontAttributes="Bold"
+             TextColor="Black"
+             FontSize="20" />
+      <Image Source="https://i.ibb.co/q5twjfw/mover-al-siguiente.png"
+             HeightRequest="20"
+             HorizontalOptions="EndAndExpand" />
+     </StackLayout>
+     <BoxView BackgroundColor="LightGray"
+              HeightRequest="0.8" />
+    
+     <BoxView BackgroundColor="LightGray"
+              HeightRequest="0.8"
+              IsVisible="false" />
+    </StackLayout>
+   </Frame>
+   <Button Text="Aceptar"
+           FontAttributes="Bold"
+           TextTransform="None"
+           CornerRadius="15"
+           BackgroundColor="#705AFE"
+           TextColor="White"
+           FontSize="30"
+           VerticalOptions="EndAndExpand"
+           Margin="20"
+           Command="{Binding VolverinfovehCommand}" />
+  </StackLayout>
+  <vistas:Marca IsVisible="{Binding Marca}" />
+  <vistas:NumeroPlaca IsVisible="{Binding Nroplaca}" />
+  <vistas:FotoVehiculo IsVisible="{Binding Fotovehiculo}" />
+ </Grid>
+</ContentView>

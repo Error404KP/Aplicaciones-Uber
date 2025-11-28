@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Uberdriver.Vistas.Verificacion.Acercademi"
+             Visual="Material">
+ <StackLayout BackgroundColor="#EDEDED">
+  <StackLayout Orientation="Horizontal"
+               Margin="20,20,20,0">
+   <Label Text="Atras"
+          HorizontalOptions="Start"
+          BackgroundColor="Transparent"
+          TextTransform="None"
+          FontAttributes="Bold"
+          FontSize="18"
+          TextColor="#7250FF"
+          VerticalOptions="Center">
+    <Label.GestureRecognizers>
+     <TapGestureRecognizer Command="{Binding VolveracercademiCommand}" />
+    </Label.GestureRecognizers>
+   </Label>
+   <Label Text="Acerca de mí"
+          FontAttributes="Bold"
+          FontSize="30"
+          VerticalOptions="Center"
+          TextColor="Black"
+          HorizontalOptions="CenterAndExpand" />
+   <Label Text="Cerrar"
+          BackgroundColor="Transparent"
+          TextTransform="None"
+          FontAttributes="Bold"
+          FontSize="18"
+          VerticalOptions="Center">
+    <Label.GestureRecognizers>
+     <TapGestureRecognizer Command="{Binding VolveracercademiCommand}" />
+    </Label.GestureRecognizers>
+   </Label>
+  </StackLayout>
+  <Frame HasShadow="False"
+         Margin="20"
+         CornerRadius="20">
+   <StackLayout>
+    <Frame Padding="0"
+           HeightRequest="100"
+           WidthRequest="100"
+           HorizontalOptions="Center"
+           CornerRadius="50"
+           HasShadow="False">
+     <Image Source="{Binding Fotoperfil}"
+            Aspect="AspectFill"
+            x:Name="foto" />
+    </Frame>
+    <Button Text="Añadir"
+            CornerRadius="15"
+            HorizontalOptions="Center"
+            BackgroundColor="#BFB5FE"
+            FontAttributes="Bold"
+            TextTransform="None"
+            FontSize="18"
+            Command="{Binding SelectFotoUserCommand}" />
+    <Entry Placeholder="Nombre"
+           BackgroundColor="White"
+           Text="{Binding Nombre}"
+           x:Name="txtnombre" />
+    <Entry Placeholder="Apellido"
+           BackgroundColor="White"
+           Text="{Binding Apellido}"
+           x:Name="txtapellido" />
+    <StackLayout>
+     <Label Text="Fecha de nacimiento"
+            TextColor="Black" />
+     <DatePicker BackgroundColor="White"
+                 Date="{Binding FechaNac}">
+      <DatePicker.Format>dd/MM/yyyy</DatePicker.Format>
+     </DatePicker>
+    </StackLayout>
+   </StackLayout>
+  </Frame>
+  <Button Text="Siguiente"
+          TextTransform="None"
+          FontAttributes="Bold"
+          Margin="20"
+          VerticalOptions="EndAndExpand"
+          FontSize="30"
+          CornerRadius="10"
+          BackgroundColor="#705AFE"
+          TextColor="White"
+          Command="{Binding VolveracercademiCommand}">
+   <Button.Triggers>
+    <DataTrigger TargetType="Button"
+                 Binding="{Binding Source={x:Reference txtnombre},Path=Text.Length}"
+                 Value="0">
+     <Setter Property="IsEnabled"
+             Value="False" />
+    </DataTrigger>
+    <DataTrigger TargetType="Button"
+                 Binding="{Binding Source={x:Reference txtapellido},Path=Text.Length}"
+                 Value="0">
+     <Setter Property="IsEnabled"
+             Value="False" />
+    </DataTrigger>
+    <DataTrigger TargetType="Button"
+                 Binding="{Binding Fotoperfil}"
+                 Value="https://i.ibb.co/LgPcDX0/usuario.png">
+     <Setter Property="IsEnabled"
+             Value="False" />
+    </DataTrigger>
+   </Button.Triggers>
+  </Button>
+ </StackLayout>
+</ContentView>
